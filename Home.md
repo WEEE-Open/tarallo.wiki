@@ -7,15 +7,15 @@ information about the items, add, delete and modify items via HTTP requests.
 ## Index
 1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki#1-managing-the-session)  
 1.1 [Checking the session status](https://github.com/WEEE-Open/tarallo/wiki#11-checking-the-session-status)  
-1.2 Login  
-1.3 Logout  
-2. Finding an item  
-2.1 Querying an item from  
+1.2 [Login]()  
+1.3 [Logout]()  
+2. [Finding an Item]()  
+2.1 [Using the Item code]()  
 
 
 ## 1. Managing the session
 ### 1.1 Checking the session status
-Make a GET request at `/v1/session`.  
+Do a GET request at `/v1/session`.  
 The application will provide you a JSON in response that will look like this:  
 ```json
 {
@@ -37,6 +37,6 @@ If the session is valid the response will look like this:
 }
 ```
 
-HTTP Responses:  
+Response codes:  
 `200` - The user is authenticated (valid session)  
 `403` - The user is not authenticated (session expired)  
