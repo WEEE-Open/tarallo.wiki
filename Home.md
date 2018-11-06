@@ -40,3 +40,8 @@ If the session is valid the response will look like this:
 Response codes:  
 `200` - The user is authenticated (valid session)  
 `403` - The user is not authenticated (session expired)  
+
+### 1.2 Login
+### 1.3 Logout
+## 2. Finding an Item
+### 2.1 Using the Item code
