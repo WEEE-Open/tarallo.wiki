@@ -16,7 +16,7 @@ information about the items, add, delete and modify items via HTTP requests.
 ## 1. Managing the session
 ### 1.1 Checking the session status
 Do a GET request at `/v1/session`.  
-The application will provide you a JSON in response that will look like this:  
+The application will provide you with a JSON in response that will look like this:  
 ```json
 {
   "status": "error",
