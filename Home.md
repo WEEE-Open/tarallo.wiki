@@ -4,10 +4,29 @@
 The T.A.R.A.L.L.O. inventory system provides you with a fancy API that lets you obtain  
 information about the items, add, delete and modify items via HTTP requests.
 
-## Functionalities
-1. Managing the session  
+## Index
+1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki)  
 1.1 Checking the session status  
 1.2 Login  
 1.3 Logout  
 2. Finding an item  
 2.1 Querying an item from  
+
+
+## 1. Managing the session
+### 1.1 Checking the session status
+Make a GET request at `/v1/session`.  
+The application will provide you a JSON in response that will look like this:  
+```json
+{
+  "status": "error",
+  "message": "Not authenticated or session expired",
+  "code": "AUTH401",
+  "data": {
+    "notes": "Try POSTing to /session"
+  }
+}
+```
+HTTP Responses:  
+`403` - The user is not authenticated (session expired)  
+`200` - The user is authenticated (valid session)  
