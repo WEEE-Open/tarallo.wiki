@@ -1,7 +1,7 @@
 # T.A.R.A.L.L.O. APIv1
 
 ## Introduction
-The T.A.R.A.L.L.O. inventory system provides you with a fancy API that lets you obtain  
+The T.A.R.A.L.L.O. inventory system comes with a fancy API that lets you obtain  
 information about the items, add, delete and modify items via HTTP requests.
 
 ## Index
