@@ -5,7 +5,7 @@ The T.A.R.A.L.L.O. inventory system provides you with a fancy API that lets you 
 information about the items, add, delete and modify items via HTTP requests.
 
 ## Index
-1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki)  
+1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki#11-checking-the-session-status)  
 1.1 Checking the session status  
 1.2 Login  
 1.3 Logout  
