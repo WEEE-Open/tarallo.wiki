@@ -7,10 +7,10 @@ information about the items, add, delete and modify items via HTTP requests.
 ## Index
 1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki#1-managing-the-session)  
 1.1 [Checking the session status](https://github.com/WEEE-Open/tarallo/wiki#11-checking-the-session-status)  
-1.2 [Login]()  
-1.3 [Logout]()  
-2. [Finding an Item]()  
-2.1 [Using the Item code]()  
+1.2 [Login](https://github.com/WEEE-Open/tarallo/wiki#12-login)  
+1.3 [Logout](https://github.com/WEEE-Open/tarallo/wiki#13-logout)  
+2. [Finding an Item](https://github.com/WEEE-Open/tarallo/wiki#2-finding-an-item)  
+2.1 [Using the Item code](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code)  
 
 
 ## 1. Managing the session
