@@ -38,5 +38,5 @@ If the session is valid the response will look like this:
 ```
 
 HTTP Responses:  
-`403` - The user is not authenticated (session expired)  
 `200` - The user is authenticated (valid session)  
+`403` - The user is not authenticated (session expired)  
