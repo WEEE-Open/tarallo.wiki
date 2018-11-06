@@ -27,6 +27,16 @@ The application will provide you a JSON in response that will look like this:
   }
 }
 ```
+If the session is valid the response will look like this:  
+```json
+{
+  "status": "success",
+  "data": {
+    "username": "John Doe"
+  }
+}
+```
+
 HTTP Responses:  
 `403` - The user is not authenticated (session expired)  
 `200` - The user is authenticated (valid session)  
