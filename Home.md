@@ -16,7 +16,7 @@ The API uses JSON format for gathering requests contents and for giving response
 
 ## 1. Managing the session
 ### 1.1 Checking the session status
-Do a GET request at `/v1/session`.  
+Do a GET request to `/v1/session`.  
 In case of session expired or user not authenticated the response will look like this:  
 ```json
 {
@@ -43,7 +43,7 @@ Response codes:
 `403` - The user is not authenticated or session has expired  
 
 ### 1.2 Login
-Do a POST request at `/v1/session`.  
+Do a POST request to `/v1/session`.  
 In the request headers place this JSON:  
 ```json
 {
@@ -59,7 +59,7 @@ Response codes:
 `400` - Wrong username or password  
 
 ### 1.3 Logout
-Do a DELETE request at `/v1/session`.  
+Do a DELETE request to `/v1/session`.  
 You must use the session cookie to authenticate this request.  
 
 Response codes:  
@@ -68,7 +68,7 @@ Response codes:
 
 ## 2. Finding an Item
 ### 2.1 Using the Item code
-Do a GET request at `/v1/items/CODE`, where CODE is the Item code.  
+Do a GET request to `/v1/items/CODE`, where CODE is the Item code.  
 If the Item exists in the database, the response will look like this:  
 ```json
 {
