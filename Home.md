@@ -52,7 +52,7 @@ In the request headers place this JSON:
   "password": "knockknock"
 }
 ```
-In case of successful login, the API will provide you with a cookie that you must use to authenticate any further requests.  
+In case of successful login, the API will provide you with a cookie that you must use to authenticate any further request.  
 
 Response codes:  
 `204` - Login successful  
