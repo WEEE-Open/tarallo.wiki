@@ -51,8 +51,7 @@ In the request headers place this JSON:
   "password": "knockknock"
 }
 ```
-In case of successful login, the API will provide you with a cookie  
-that you must use to authenticate any further requests.  
+In case of successful login, the API will provide you with a cookie that you must use to authenticate any further requests.  
 
 Response codes:  
 `204` - Login successful  
@@ -69,6 +68,7 @@ Response codes:
 ## 2. Finding an Item
 ### 2.1 Using the Item code
 Do a GET request to `/v1/items/CODE`, where CODE is the Item code.  
+You must use the session cookie to authenticate this request.  
 If the Item exists in the database, the response will look like this:  
 ```json
 {
