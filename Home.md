@@ -86,8 +86,8 @@ If the Item exists in the database, the response will look like this:
       "power-connector": "barrel",
       "psu-ampere": 3.5,
       "psu-volt": 18.5,
-      "sn": "CNU444F23H",
-      "software": "Windows XP",
+      "sn": "CNU666D24G",
+      "software": "Xubuntu 18.04 LTS",
       "type": "case",
       "working": "yes"
     },
@@ -101,10 +101,10 @@ If the Item exists in the database, the response will look like this:
           "integrated-graphics-brand": "ATI",
           "integrated-graphics-model": "Mobility Radeon 9600/9700",
           "key-bios-setup": "F10",
-          "mac": "00:11:85:85:d6:6d",
+          "mac": "c0:ff:ee:b3:33:3f",
           "mini-jack-ports-n": 2,
           "mini-pci-sockets-n": 1,
-          "model": "0890",
+          "model": "0890h",
           "motherboard-form-factor": "proprietary-laptop",
           "owner": "DISAT",
           "parallel-ports-n": 1,
@@ -138,7 +138,6 @@ If the Item exists in the database, the response will look like this:
               "capacity-byte": 536870912,
               "frequency-hertz": 167000000,
               "model": "NT512D64SH8A0FM-6K",
-              "notes": "Quanto è grande?",
               "owner": "DISAT",
               "ram-form-factor": "sodimm",
               "ram-type": "ddr",
@@ -151,10 +150,10 @@ If the Item exists in the database, the response will look like this:
             "features": {
               "brand": "HP",
               "brand-manufacturer": "Intel",
-              "mac": "00:0e:35:72:2d:a0",
+              "mac": "00:0e:35:7d:33:b0",
               "mini-pci-sockets-n": 1,
               "model": "PRO/Wireless 2200BG",
-              "sn": "CNX4389TD5",
+              "sn": "CNX7373ASD",
               "type": "wifi-card"
             }
           }
@@ -170,7 +169,7 @@ If the Item exists in the database, the response will look like this:
           "model": "MK4026GAX",
           "owner": "DISAT",
           "smart-data": "ok",
-          "sn": "X4HF1140T",
+          "sn": "X1HF4444T",
           "spin-rate-rpm": 5400,
           "type": "hdd",
           "working": "yes"
