@@ -12,6 +12,7 @@ The API expects a JSON and provides a JSON for each request and response.
 1.3 [Logout](https://github.com/WEEE-Open/tarallo/wiki#13-logout)  
 2. [Finding an Item](https://github.com/WEEE-Open/tarallo/wiki#2-finding-an-item)  
 2.1 [Using the Item code](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code)  
+3. [Adding a new Item]()
 
 
 ## 1. Managing the session
@@ -65,3 +66,4 @@ Response codes:
 `204` - Logout successful 
 ## 2. Finding an Item
 ### 2.1 Using the Item code
+## 3. Adding a new Item
