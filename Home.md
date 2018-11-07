@@ -81,7 +81,7 @@ If the Item exists in the database, the response will look like this:
       "model": "Compaq nc6000 (PD468AA#ABZ)",
       "motherboard-form-factor": "proprietary-laptop",
       "notes": "Supporta PXE (attivare in BIOS > security, F12 per usarlo), A61 adatto. No PAE, usare \"forcepae\" e parte. Scheda wifi rilevata ma è disattivata e non trova reti, capire perché. La batteria dura 38 min. Lettore di schede SD.",
-      "os-license-code": "B2KGXJK97Y9DHKKYVT8YBWMD8",
+      "os-license-code": "TH1S-1SN0T-AV4L-1DPR-0DUC-TK3Y",
       "os-license-version": "Windows XP Professional",
       "power-connector": "barrel",
       "psu-ampere": 3.5,
