@@ -12,7 +12,7 @@ The API expects a JSON and provides a JSON for each request and response.
 1.3 [Logout](https://github.com/WEEE-Open/tarallo/wiki#13-logout)  
 2. [Finding an Item](https://github.com/WEEE-Open/tarallo/wiki#2-finding-an-item)  
 2.1 [Using the Item code](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code)  
-3. [Adding a new Item]()
+3. [Adding a new Item](https://github.com/WEEE-Open/tarallo/wiki#3-adding-a-new-item)
 
 
 ## 1. Managing the session
