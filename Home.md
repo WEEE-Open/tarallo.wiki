@@ -43,6 +43,20 @@ Response codes:
 `403` - The user is not authenticated (session expired)  
 
 ### 1.2 Login
+Do a POST request at `/v1/session`.  
+In the request headers place this JSON:  
+```json
+{
+  "username": "John Doe",
+  "password": "knockknock"
+}
+```
+In case of successful login, the API will provide you with a cookie  
+that you must use to authenticate any further requests.  
+
+Response codes:  
+`204` - Login successful.  
+
 ### 1.3 Logout
 ## 2. Finding an Item
 ### 2.1 Using the Item code
