@@ -3,6 +3,7 @@
 ## Introduction
 The T.A.R.A.L.L.O. inventory system comes with a fancy API that lets you obtain  
 information about the items, add, delete and modify items via HTTP requests.
+The API expects a JSON and provides a JSON for each request and response.
 
 ## Index
 1. [Managing the session](https://github.com/WEEE-Open/tarallo/wiki#1-managing-the-session)  
@@ -16,7 +17,7 @@ information about the items, add, delete and modify items via HTTP requests.
 ## 1. Managing the session
 ### 1.1 Checking the session status
 Do a GET request at `/v1/session`.  
-The application will provide you with a JSON in response that will look like this:  
+In case of session expired or user not authenticated the response will look like this:  
 ```json
 {
   "status": "error",
