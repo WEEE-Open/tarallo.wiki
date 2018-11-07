@@ -11,6 +11,7 @@ The API uses JSON format for gathering requests contents and for giving response
 1.3 [Logout](https://github.com/WEEE-Open/tarallo/wiki#13-logout)  
 2. [Finding an Item](https://github.com/WEEE-Open/tarallo/wiki#2-finding-an-item)  
 2.1 [Using the Item code](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code)  
+2.2 [Finding an Item location](https://github.com/WEEE-Open/tarallo/wiki#22-finding-an-item-location)
 3. [Adding a new Item](https://github.com/WEEE-Open/tarallo/wiki#3-adding-a-new-item)
 
 
@@ -203,5 +204,9 @@ Response codes:
 `200` - Item found  
 `404` - Item not found  
 `403` - The user is not authenticated or session has expired  
+
+### 2.2 Finding an Item location
+See [2.1](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code).  
+The response contains the location of the Item as well.  
 
 ## 3. Adding a new Item
