@@ -55,8 +55,13 @@ In case of successful login, the API will provide you with a cookie
 that you must use to authenticate any further requests.  
 
 Response codes:  
-`204` - Login successful.  
+`204` - Login successful  
 
 ### 1.3 Logout
+Do a DELETE request at `/v1/session`.  
+You must use the session cookie to authenticate this request.  
+
+Response codes:  
+`204` - Logout successful 
 ## 2. Finding an Item
 ### 2.1 Using the Item code
