@@ -2,7 +2,7 @@
 
 ## Introduction
 The T.A.R.A.L.L.O. inventory system comes with a fancy API that lets you obtain  
-information about the items, add, delete and modify items via HTTP requests.
+information about the items, add, delete and modify items via HTTP requests.  
 The API expects a JSON and provides a JSON for each request and response.
 
 ## Index
