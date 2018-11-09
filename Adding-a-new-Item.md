@@ -65,7 +65,7 @@ The "code" parameter is not allowed for outer items.
 Responses contain the item code as the only data:
 
 ```JSON
-{"status":"success","data":"PC42"}
+{"status":"success", "data":"PC42"}
 ```
 
 or you may use the `?loopback` parameter to request a
