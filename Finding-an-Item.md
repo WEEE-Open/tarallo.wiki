@@ -134,7 +134,7 @@ If the Item exists in the database, the response will look like this:
 Response codes:  
 `200` - Item found  
 `404` - Item not found  
-`403` - The user is not authenticated or session has expired  
+`401` - The user is not authenticated or session has expired  
 
 ## From a single feature (if it's reasonably unique)
 
@@ -168,7 +168,9 @@ GET /v1/features/sn/serial-number-that-doesnt-exist
 }
 ```
 
-It always returns 200 and an array which may be empty or may be not.
+Response codes:  
+`200` - Request succeeded (may contain results or an empty array)  
+`401` - The user is not authenticated or session has expired  
 
 ## From features
 
