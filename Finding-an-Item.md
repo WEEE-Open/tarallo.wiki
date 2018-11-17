@@ -1,5 +1,5 @@
-## 2. Finding an Item
-### 2.1 Using the Item code
+## From the Item code
+
 Do a GET request to `/v1/items/CODE`, where CODE is the Item code.  
 You must use the session cookie to authenticate this request.  
 If the Item exists in the database, the response will look like this:  
@@ -136,6 +136,40 @@ Response codes:
 `404` - Item not found  
 `403` - The user is not authenticated or session has expired  
 
-### 2.2 Finding an Item location
-See [2.1](https://github.com/WEEE-Open/tarallo/wiki#21-using-the-item-code).  
-The response contains the location of the Item as well.  
+## From a single feature (if it's reasonably unique)
+
+There's a `GET /v1/features/{feature}/{value}` endpoint that returns a list of items with a given feature value that must match exactly. Only text features are supported, i.e. the ones that you type into a text box (no dropdown, no numeric values with units, etc...).
+
+It returns *only the codes* of the first *few* items, so it is useful only for features that should be unique, like serial numbers. The code that feeds the endpoint is used internally to find duplicate serial numbers, for example.
+
+Examples:
+
+```HTTP
+GET /v1/features/sn/CN0M618F179729260FVOA00
+```
+
+```Json
+{
+  "status": "success",
+  "data": [
+    "A5"
+  ]
+}
+```
+
+```HTTP
+GET /v1/features/sn/serial-number-that-doesnt-exist
+```
+
+```Json
+{
+  "status": "success",
+  "data": []
+}
+```
+
+It always returns 200 and an array which may be empty or may be not.
+
+## From features
+
+If you need anything more complex or expect a lot of results, use the `search` endpoints.
