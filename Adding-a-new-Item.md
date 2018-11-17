@@ -82,5 +82,6 @@ Location: /v1/items/PC42
 Response codes:  
 `201` - Item created  
 `400` - Bad request (malformed JSON, validation failed, location does not exist, etc...)  
-`403` - The user is not authenticated or session has expired  
+`401` - The user is not authenticated or session has expired  
+`403` - The user doesn't have permission to add new items  
 `404` - Item code contains invalid characters. Yes this is a bug and will be fixed someday  
