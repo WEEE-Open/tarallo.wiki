@@ -1,10 +1,8 @@
-## Validation and "fixup"
+All items go through a two-step validation process, that takes into
+account their features and their location:
 
-All items go through a two-step validation process, that
-takes into account their features and their location:
-
-- Fixup: try to move misplaced items to their correct location
-- Validation: check that no impossible placements are still there,
+- **Fixup**: try to move misplaced items to their correct location
+- **Validation**: check that no impossible placements are still there,
 accept or reject the entire request accordingly
 
 For instance, fixup moves RAM modules from a case to the motherboard
@@ -16,7 +14,8 @@ and does the same for CPUs and motherboards, and prevents impossible
 placements like a CPU inside a HDD, and the like.
 If any validation step fails, the entire request is rejected.
 
-This is done both for newly added items, and for "move" operations.  
+This is done *both for newly added items, and for "move" operations*,
+even moves that restore deleted items.    
 The `src/ItemLocationValidator.php` file contains the code that does
 all these checks.
 
