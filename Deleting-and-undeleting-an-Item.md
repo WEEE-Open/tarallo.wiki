@@ -86,7 +86,7 @@ If it doesn't, you may get this kind of responses:
 
 Response codes:  
 201 - Item has been restored  
-400 - Malformed request or parent item doesn't exist
+400 - Malformed request or parent item doesn't exist  
 401 - User not authenticated or session expired  
 403 - User not authorized to move items around  
 404 - Item is not in the trash can (not deleted or not existing)  
