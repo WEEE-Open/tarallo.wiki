@@ -1,6 +1,6 @@
 ## Adding a new Item
 
-Do a POST request to `/v1/items`, ora a PUT to `/v1/items/CODE`
+Do a POST request to `/v1/items`, or a PUT to `/v1/items/CODE`
 if you want to manually assign a code. If some items don't have a code,
 the server will try to generate one for each item.
 
