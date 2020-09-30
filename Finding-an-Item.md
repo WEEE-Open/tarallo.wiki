@@ -1,12 +1,10 @@
-## From the Item code
+## Get a Item
 
-Do a GET request to `/v1/items/CODE`, where CODE is the Item code.  
+Do a GET request to `/v2/items/CODE`, where CODE is the Item code.  
 You must use the session cookie to authenticate this request.  
 If the Item exists in the database, the response will look like this:  
 ```json
 {
-  "status": "success",
-  "data": {
     "code": "95",
     "features": {
       "brand": "HP",
@@ -127,7 +125,6 @@ If the Item exists in the database, the response will look like this:
       "LabFis4",
       "ArmadioL"
     ]
-  }
 }
 ```
 
@@ -135,6 +132,44 @@ Response codes:
 `200` - Item found  
 `404` - Item not found  
 `401` - The user is not authenticated or session has expired  
+
+## Get an item's history
+
+Request: 
+```HTTP
+GET /v2/items/{id}/history
+```
+
+Return:
+
+* change `string` descrizione
+* other `string` descrizione
+* time `string` when the change happened
+* user `string` who made the change
+
+Example:
+```json
+[
+  {
+  "change": "M",
+  "other": "B25",
+  "time": "1590355283.959208",
+  "user": "ExampleScript"
+  },
+  {
+    "change": "U",
+    "other": null,
+    "time": "1590355283.956257",
+    "user": "ExampleScript"
+  },
+  {
+    "change": "C",
+    "other": null,
+    "time": "1590355283.949887",
+    "user": "ExampleScript"
+  }
+]
+```
 
 ## From a single feature (if it's reasonably unique)
 
