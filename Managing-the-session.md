@@ -1,6 +1,6 @@
 ## Checking the session status
 
-Do a GET request to `/v1/session`.  
+Do a GET request to `/v2/session`.  
 In case of session expired or user not authenticated the response will look like this:  
 ```json
 {
@@ -15,10 +15,9 @@ In case of session expired or user not authenticated the response will look like
 If the session is valid the response will look like this:  
 ```json
 {
-  "status": "success",
-  "data": {
-    "username": "John Doe"
-  }
+  "username": "John.Doe"
+  "cn": "John Doe"
+  "level": 0
 }
 ```
 
