@@ -1,4 +1,4 @@
-# T.A.R.A.L.L.O. APIv1
+# T.A.R.A.L.L.O. APIv2
 
 ## Introduction
 
