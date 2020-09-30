@@ -15,8 +15,8 @@ In case of session expired or user not authenticated the response will look like
 If the session is valid the response will look like this:  
 ```json
 {
-  "username": "John.Doe"
-  "cn": "John Doe"
+  "username": "John.Doe",
+  "cn": "John Doe",
   "level": 0
 }
 ```
