@@ -133,44 +133,6 @@ Response codes:
 `404` - Item not found  
 `401` - The user is not authenticated or session has expired  
 
-## Get an item's history
-
-Request: 
-```HTTP
-GET /v2/items/{id}/history
-```
-
-Return:
-
-* change `string` descrizione
-* other `string` descrizione
-* time `string` when the change happened
-* user `string` who made the change
-
-Example:
-```json
-[
-  {
-  "change": "M",
-  "other": "B25",
-  "time": "1590355283.959208",
-  "user": "ExampleScript"
-  },
-  {
-    "change": "U",
-    "other": null,
-    "time": "1590355283.956257",
-    "user": "ExampleScript"
-  },
-  {
-    "change": "C",
-    "other": null,
-    "time": "1590355283.949887",
-    "user": "ExampleScript"
-  }
-]
-```
-
 ## From a single feature (if it's reasonably unique)
 
 There's a `GET /v1/features/{feature}/{value}` endpoint that returns a list of items with a given feature value that must match exactly. Only text features are supported, i.e. the ones that you type into a text box (no dropdown, no numeric values with units, etc...).
