@@ -1,6 +1,9 @@
 ## Deleting
 
-Send a `DELETE /v1/items/CODE` request.
+Request:
+```http
+DELETE /v2/items/CODE
+```
 
 Not that items that contain other items cannot be deleted and there's not API endpoint for recursive deletion, you'll have to delete their content or move it elsewhere. If you try to delete them, you'll get this 400 response:
 
@@ -25,7 +28,10 @@ Response codes:
 
 Items can be only soft-deleted: that is, they are removed from the item tree and any attempt to get them will return a 404, but they still retain all their features and can be recovered.
 
-You can check if an item has been soft deleted and thus can be recovered with `GET /v1/deleted/R420`.
+You can check if an item has been soft deleted and thus can be recovered with
+```http
+GET /v1/deleted/R420
+```
 
 This means it has been deleted but can be recovered:
 
