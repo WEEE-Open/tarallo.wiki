@@ -1,7 +1,14 @@
 ## Adding a new Item
 
-Do a POST request to `/v1/items`, or a PUT to `/v1/items/CODE`
-if you want to manually assign a code. If some items don't have a code,
+Requests:
+```http
+POST /v2/items
+```
+If you want to manually assign a code use a PUT request instead
+```http
+PUT /v2/items/{CODE}
+```
+If some items don't have a code,
 the server will try to generate one for each item.
 
 You must use the session cookie to authenticate this request.  
@@ -69,14 +76,14 @@ Responses contain the item code as the only data:
 ```
 
 or you may use the `?loopback` parameter to request a
-copy of the entire item, e.g. do a `POST /v1/items?loopback`
-ora a `PUT /v1/items/CODE?loopback`.
+copy of the entire item, e.g. do a `POST /v2/items?loopback`
+ora a `PUT /v2/items/CODE?loopback`.
 
 In any case, the response contains a `Location:` header with
 the URL of the newly added item, e.g.:
 
 ```HTTP
-Location: /v1/items/PC42
+Location: /v2/items/PC42
 ```
 
 Response codes:  
