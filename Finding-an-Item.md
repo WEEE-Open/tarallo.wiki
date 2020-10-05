@@ -142,7 +142,7 @@ It returns *only the codes* of the first *few* items, so it is useful only for f
 Examples:
 
 ```HTTP
-GET /v1/features/sn/CN0M618F179729260FVOA00
+GET /v2/features/sn/CN0M618F179729260FVOA00
 ```
 
 ```Json
@@ -155,7 +155,7 @@ GET /v1/features/sn/CN0M618F179729260FVOA00
 ```
 
 ```HTTP
-GET /v1/features/sn/serial-number-that-doesnt-exist
+GET /v2/features/sn/serial-number-that-doesnt-exist
 ```
 
 ```Json
