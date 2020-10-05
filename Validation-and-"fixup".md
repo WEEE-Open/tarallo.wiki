@@ -21,4 +21,4 @@ all these checks.
 
 Both validation and fixup can be disabled on a per-request basis, with
 a parameter which will not be named since you shouldn't use it: if you
-really (and desperately) need it, check `APIv1/Controller.php`.
+really (and desperately) need it, check `APIv2/Controller.php`.
