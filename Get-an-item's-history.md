@@ -7,10 +7,18 @@ GET /v2/items/{id}/history
 
 Return:
 
-* change `string` descrizione
-* other `string` descrizione
+* change `string` the change occured, see the list below
+* other `string` where is moved, if moved, else null
 * time `string` when the change happened
 * user `string` who made the change
+
+Change char list:
+* C: create
+* U: update, feature(s) are modificated
+* M: move
+* D: delete
+* R: rename
+* L: lose
 
 Example:
 ```json
