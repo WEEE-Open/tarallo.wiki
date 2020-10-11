@@ -11,7 +11,7 @@ The API uses JSON format for gathering requests contents and for giving response
 * [Managing the session (login and logout)](https://github.com/WEEE-Open/tarallo/wiki/Managing-the-session)
 * [Finding an Item](https://github.com/WEEE-Open/tarallo/wiki/Finding-an-Item)
 * [Adding a new Item](https://github.com/WEEE-Open/tarallo/wiki/Adding-a-new-Item)
-* Updating an Item (to be written)
+* [Updating an Item](https://github.com/WEEE-Open/tarallo/wiki/Updating-a-Item)
 * [Deleting and undeleting an Item](https://github.com/WEEE-Open/tarallo/wiki/Deleting-and-undeleting-an-Item)
 * [Validation and "fixup"](https://github.com/WEEE-Open/tarallo/wiki/Validation-and-"fixup")
 * Moving an Item (to be written)
