@@ -17,6 +17,13 @@ Example:
 `/getItemByNotFeature/type=cpu/brand` will return the list of CPUs without a brand specificated
 
 ## Get recent audit by type
-
+Request:
+```http
+GET /getRecentAuditByType/{type}[/{howMany}]
+```
 
 ## Get count by feature
+Request:
+```http
+GET /getCountByFeature/{feature}[/{filter}[/{location}[/{creation[/{deleted[/{cutoff}]]]]]
+```
