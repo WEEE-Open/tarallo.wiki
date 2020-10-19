@@ -21,7 +21,31 @@ Request:
 ```http
 GET /getRecentAuditByType/{type}[/{howMany}]
 ```
+Get all recent changes filtered by change type
 
+* `type` the change you want to filter. See the list below.
+* `howMany` how many changes you want to recive. Default is 100.
+
+Change char list:
+
+* C: create
+* U: update, feature(s) are modificated
+* M: move
+* D: delete
+* R: rename
+* L: lose
+
+You will get a json with format "code": "time of the change"
+Example:
+```json
+{
+  "203": "1602753536.986703",
+  "R87": "1602753562.273268",
+  "B237": "1602753524.907019",
+  "C254": "1602751601.707732",
+  "D12": "1602491494.600757"
+}
+```
 ## Get count by feature
 Request:
 ```http
