@@ -1,0 +1,7 @@
+## Getting a product
+Request:
+```http
+GET /v2/products/{brand}/{model}/{variant}
+```
+
+Where `brand`, `model` and `variant` are the paramenters of the product you want to get.
