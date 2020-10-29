@@ -1,6 +1,6 @@
 Request:
 ```http
-POST v2/bulk/add/{identifier}
+POST /v2/bulk/add/{identifier}
 ```
 
 Call this request to bulk add items. You must chose an identifier for the bulk.
