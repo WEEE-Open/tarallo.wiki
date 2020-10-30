@@ -21,6 +21,6 @@ The API uses JSON format for gathering requests contents and for giving response
 * [Adding bulk items](https://github.com/WEEE-Open/tarallo/wiki/Bulk-items)
 * [Creating a product](https://github.com/WEEE-Open/tarallo/wiki/Creating-a-product)
 * [Getting a product](https://github.com/WEEE-Open/tarallo/wiki/Getting-a-product)
-* [Updating a product](https://github.com/WEEE-Open/tarallo/wiki/Renaming-a-product)
+* [Updating a product](https://github.com/WEEE-Open/tarallo/wiki/Updating-a-product)
 * [Deleting a product](https://github.com/WEEE-Open/tarallo/wiki/Deleting-a-product)
 * [Super uber cool function](https://youtu.be/dQw4w9WgXcQ)
