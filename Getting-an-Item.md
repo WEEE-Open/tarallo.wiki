@@ -128,6 +128,73 @@ If the Item exists in the database, the response will look like this:
 }
 ```
 
+However, note that products and items are merged. This is easier when you just want to read, but if you plan to modify an item in some way it's not ideal.
+
+Alternatively, you can make a request to `/v2/items/CODE?separate`.
+
+Compare, without `?separate` (item and product merged):
+
+```json
+{
+  "code": "R777",
+  "features": {
+    "capacity-byte": 536870912,
+    "color": "green",
+    "frequency-hertz": 667000000,
+    "ram-ecc": "no",
+    "ram-form-factor": "dimm",
+    "ram-type": "ddr2",
+    "type": "ram",
+    "brand": "Samsung",
+    "model": "S667ABC512",
+    "sn": "ASD10A7C123456",
+    "variant": "v1",
+    "working": "no"
+  },
+  "location": [
+    "Polito",
+    "Chernobyl",
+    "Table",
+    "RamBox"
+  ]
+}
+```
+
+and with `?separate`:
+
+```
+{
+  "code": "R777",
+  "features": {
+    "brand": "Samsung",
+    "model": "S667ABC512",
+    "sn": "ASD10A7C123456",
+    "variant": "v1",
+    "working": "no"
+  },
+  "product": {
+    "brand": "Samsung",
+    "model": "S667ABC512",
+    "variant": "v1",
+    "features": {
+      "capacity-byte": 536870912,
+      "color": "green",
+      "frequency-hertz": 667000000,
+      "ram-ecc": "no",
+      "ram-form-factor": "dimm",
+      "ram-type": "ddr2",
+      "type": "ram"
+    }
+  },
+  "location": [
+    "Polito",
+    "Chernobyl",
+    "Table",
+    "RamBox"
+  ]
+}
+```
+
 Response codes:  
 `200` - Item found  
 `404` - Item not found  
