@@ -20,3 +20,6 @@ If the session is valid the response will look like this:
 Response codes:  
 `200` - The user is authenticated (valid session)  
 `401` - The user is not authenticated or session has expired  
+## Authentication
+For authenticating yourself, you need to put in the Header of the request the Key "Authentication"  
+and in the value the Authorization Token obtained from TARALLO
