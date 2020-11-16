@@ -1,3 +1,18 @@
+## Authentication
+
+For authenticating yourself, you need to put in the HTTP header of the request the Key `Authorization`  
+and in the value the Token obtained from TARALLO.
+
+To get a token:
+
+1. Open TARALLO
+2. Go to Options
+3. Type any description ("My awesome program that accesses the APIs")
+4. Press the button
+5. Copy the token from the green confirmation message
+
+Part of the token is hashed in the database, that's why it's replaced by ********** in the table, copy it from the green thing 'cause that's the only time you're going to see it un-hashed and in plain text.
+
 ## Checking the session status
 
 Do a GET request to `/v2/session`.  
@@ -20,6 +35,3 @@ If the session is valid the response will look like this:
 Response codes:  
 `200` - The user is authenticated (valid session)  
 `401` - The user is not authenticated or session has expired  
-## Authentication
-For authenticating yourself, you need to put in the Header of the request the Key "Authorization"  
-and in the value the Authorization Token obtained from TARALLO
