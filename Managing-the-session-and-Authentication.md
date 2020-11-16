@@ -1,9 +1,9 @@
 ## Authentication
 
 For authenticating yourself, you need to put in the HTTP header of the request the Key `Authorization`  
-and in the value the Token obtained from TARALLO.
+and in the value the string `Token`, a space and the token obtained from TARALLO.
 
-e.g. `Authorization: NWsanFtM214ZKcOAPJeUNw:68hQ1XECOswi2Zn2ZuWJuOrVVzcp3xbwRRKnarMH1bk`
+e.g. `Authorization: Token NWsanFtM214ZKcOAPJeUNw:68hQ1XECOswi2Zn2ZuWJuOrVVzcp3xbwRRKnarMH1bk`
 
 To get a token:
 
