@@ -3,14 +3,16 @@
 For authenticating yourself, you need to put in the HTTP header of the request the Key `Authorization`  
 and in the value the string `Token`, a space and the token obtained from TARALLO.
 
-e.g. `Authorization: Token NWsanFtM214ZKcOAPJeUNw:68hQ1XECOswi2Zn2ZuWJuOrVVzcp3xbwRRKnarMH1bk`
+e.g. `Authorization: Token yoLeCHmEhNNseN0BlG0s3A:ksfPYziGg7ebj0goT0Zc7pbmQEIYvZpRTIkwuscAM_k`
 
-To get a token:
+Specifically, that's the default token for the development version. When you do a `vagrant up`, you get that token already configured.
+
+If you want to add more tokens (e.g. in production):
 
 1. Open TARALLO
 2. Go to Options
 3. Type any description ("My awesome program that accesses the APIs")
-4. Press the button
+4. Press "Get token"
 5. Copy the token from the green confirmation message
 
 Part of the token is hashed in the database, that's why it's replaced by ********** in the table, copy it from the green thing 'cause that's the only time you're going to see it un-hashed and in plain text.
