@@ -4,7 +4,7 @@ Request:
 GET /getItemByNotFeature/{filter}/{notFeature}[/{location}[/{limit}[/{creation}[/{deleted}]]]]
 ```
 Send this request to get a list of items with the feature in `filter` and don't have a feature
-specificated in `notFeature`
+specified in `notFeature`
 
 * `filter` feature that should be there write as `type`=`value`
 * `notFeature` Feature that should not be present at all
@@ -14,7 +14,7 @@ specificated in `notFeature`
 * `deleted` Also count deleted/lost items
 
 Example:
-`/getItemByNotFeature/type=cpu/brand` will return the list of CPUs without a brand specificated
+`/getItemByNotFeature/type=cpu/brand` will return the list of CPUs without a brand specified
 
 ## Get recent audit by type
 Request:
@@ -24,12 +24,12 @@ GET /getRecentAuditByType/{type}[/{howMany}]
 Get all recent changes filtered by change type
 
 * `type` the change you want to filter. See the list below.
-* `howMany` how many changes you want to recive. Default is 100.
+* `howMany` how many changes you want to receive. Default is 100.
 
 Change char list:
 
 * C: create
-* U: update, feature(s) are modificated
+* U: update, feature(s) are modified
 * M: move
 * D: delete
 * R: rename
