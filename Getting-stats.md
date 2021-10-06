@@ -51,3 +51,11 @@ Request:
 ```http
 GET /getCountByFeature/{feature}[/{filter}[/{location}[/{creation[/{deleted[/{cutoff}]]]]]
 ```
+Return the count of items with a specific set of feature  
+
+* `feature` The feature you want to count
+* `filter` Feature that must match, useful to select items by type
+* `location` Consider only in this location and subtree
+* `creation` Creation date
+* `deleted` Also count deleted/lost items, defaults to false (don't count them)
+* `cutoff` Report features only if count is greater than (or equal to) this number, useful for text features with lots of possible values  
