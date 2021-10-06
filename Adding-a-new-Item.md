@@ -77,7 +77,7 @@ Responses contain the item code as the only data:
 
 or you may use the `?loopback` parameter to request a
 copy of the entire item, e.g. do a `POST /v2/items?loopback`
-ora a `PUT /v2/items/CODE?loopback`.
+or a `PUT /v2/items/CODE?loopback`.
 
 In any case, the response contains a `Location:` header with
 the URL of the newly added item, e.g.:
