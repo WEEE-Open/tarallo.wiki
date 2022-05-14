@@ -5,7 +5,7 @@ and in the value the string `Token`, a space and the token obtained from TARALLO
 
 e.g. `Authorization: Token yoLeCHmEhNNseN0BlG0s3A:ksfPYziGg7ebj0goT0Zc7pbmQEIYvZpRTIkwuscAM_k`
 
-Specifically, that's the default token for the development version. When you do a `vagrant up`, you get that token already configured.
+Specifically, that's the default token for the development version. When you do a `make up`, you get that token already configured.
 
 If you want to add more tokens (e.g. in production):
 
