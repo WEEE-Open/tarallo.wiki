@@ -1,3 +1,35 @@
+## Get list of item IDs that have a certain feature
+Request:
+```http
+GET /getItemsForEachValue/{feature}[/{filter}[/{location}[/{creation}[/{deleted}]]]]
+```
+Send this request to get a list of item IDs that have a certain feature. They will be grouped by feature value. If filter is specified it will show only IDs of items that have that particular feature of that particular value. If none exist it will return an empty array. Example response below.
+
+* `feature` Feature name to look for
+* `filter` The value you want the feature to be
+* `location` Only items that are in a location
+* `limit` Maximum number of results
+* `creation` creation date (starts from here)
+* `deleted` Also count deleted/lost items
+
+```http
+GET /getItemsForEachValue/color
+
+{
+   "green": ["B100", "B200", "..." ],
+   "red": ["C100", "C200", "..." ]
+}
+
+GET /getItemsForEachValue/color/green
+
+{
+   "green": ["B100", "B200", "..." ]
+}
+
+GET /getItemsForEachValue/color/teal
+
+[]
+```
 ## Get item by not feature
 Request:
 ```http
