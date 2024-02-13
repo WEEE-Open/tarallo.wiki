@@ -162,7 +162,7 @@ Compare, without `?separate` (item and product merged):
 
 and with `?separate`:
 
-```
+```json
 {
   "code": "R777",
   "features": {
