@@ -25,7 +25,7 @@ The API uses JSON format for gathering requests contents and for giving response
 * [Getting a product](#Getting-a-product)
 * [Updating a product](#Updating-a-product)
 * [Deleting a product](#Deleting-a-product)
-* [Autosuggest](#Autosuggest-items)
+* [Autosuggest Items](#Autosuggest-items)
 
 ---
 
